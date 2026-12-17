@@ -1,0 +1,512 @@
+[
+  {
+    "seed": 42,
+    "gpu": 0,
+    "jobs": [
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M1_5-5-5_s42"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M3_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M1_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M3_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M1_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M3_5-5-5_s42"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M2_5-5-5_s42"
+      }
+    ]
+  },
+  {
+    "seed": 43,
+    "gpu": 1,
+    "jobs": [
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M1_5-5-5_s43"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M3_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M1_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M3_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M1_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M3_5-5-5_s43"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M2_5-5-5_s43"
+      }
+    ]
+  },
+  {
+    "seed": 123,
+    "gpu": 0,
+    "jobs": [
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M1_5-5-5_s123"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M3_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M1_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M3_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M1_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M3_5-5-5_s123"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M2_5-5-5_s123"
+      }
+    ]
+  },
+  {
+    "seed": 2026,
+    "gpu": 0,
+    "jobs": [
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M1_5-5-5_s2026"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M3_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M1_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M3_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M1_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M3_5-5-5_s2026"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M2_5-5-5_s2026"
+      }
+    ]
+  },
+  {
+    "seed": 3407,
+    "gpu": 1,
+    "jobs": [
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M1_5-5-5_s3407"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "baseline_C3_B240",
+        "id": "CIC_IDS_M3_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M1_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C5_B240",
+        "id": "CIC_IDS_M3_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M1_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "clients_C10_B240",
+        "id": "CIC_IDS_M3_5-5-5_s3407"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "system_C5_B144",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "system_C10_B72",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B30",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B60",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B120",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "condition": "buffer_C3_B480",
+        "id": "CIC_IDS_M2_5-5-5_s3407"
+      }
+    ]
+  }
+]

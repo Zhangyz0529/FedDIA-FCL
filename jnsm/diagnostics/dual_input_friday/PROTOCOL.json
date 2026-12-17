@@ -1,0 +1,55 @@
+{
+  "status": "FROZEN_BEFORE_NEW_MODEL_PERFORMANCE",
+  "source_days": [
+    "Tuesday",
+    "Wednesday"
+  ],
+  "external_day": "Friday",
+  "source_taxonomy": [
+    "BENIGN",
+    "FTP-Patator",
+    "SSH-Patator",
+    "DoS"
+  ],
+  "unknown_external_attacks": [
+    "DDoS",
+    "PortScan"
+  ],
+  "tasks": [
+    "BENIGN+FTP-Patator",
+    "BENIGN+SSH-Patator",
+    "BENIGN+DoS"
+  ],
+  "clients": 3,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "seeds": [
+    42,
+    43,
+    123
+  ],
+  "methods": [
+    "M0",
+    "M4"
+  ],
+  "per_client_task_class": {
+    "train": 600,
+    "val": 150,
+    "test": 150
+  },
+  "source_group_split": "sha256(dayholdout-v1|split_group_id) modulo100: <70 train,<85 val,else source test",
+  "assignment": "disjoint sample-id hashes select client and (for benign only) task; smallest retain hashes per cell",
+  "external_sampling": "smallest external-sample-id hashes, at most3000 per BENIGN/DDoS/PortScan class",
+  "cross_day_groups": "exclude every connected split_group_id spanning more than one day",
+  "scaler": "Task1 source train only, frozen",
+  "selection": "fixed final checkpoint; no hyperparameter or schedule selection",
+  "alarm": "float64 softmax, attack mass; source cumulative task validation only; ROC all distinct candidates + positive infinity; maxTPR then minFPR then largest threshold, inclusive >=; targets1% and0.1%",
+  "test_gate": "all six training runs complete before source-test and Friday inference",
+  "history": "Previously studied sources; new run-level day isolation, NOT untouched independent confirmation",
+  "primary": "Friday per-attack TPR and benign FPR; source multiclass F1 separately; no closed-set Friday multiclass success claim",
+  "training_settings": "archived shared AdamW settings, batch64/local_epochs3/ER240/weight0.5",
+  "sample_unit": "accepted CSV-matched observed-session window; inherited accepted source policy, not application-session authentication"
+}

@@ -1,0 +1,20 @@
+{
+  "H_budget": "snapshots/H_budget",
+  "H_fixed": "snapshots/H_fixed",
+  "M4_hardware": "snapshots/M4_hardware",
+  "M4_original": "snapshots/M4_original",
+  "af_small": "snapshots/af_small",
+  "allocation": "snapshots/allocation",
+  "component_controls": "snapshots/component_controls",
+  "confirmatory": "snapshots/confirmatory",
+  "core": "snapshots/core",
+  "executed_runners": "snapshots/executed_runners",
+  "fifo_lwf": "snapshots/fifo_lwf",
+  "fixed_exposure": "snapshots/fixed_exposure",
+  "protocolB": "snapshots/protocolB",
+  "protocolC": "snapshots/protocolC",
+  "recent_externals": "snapshots/recent_externals",
+  "refed_executed_reuse": "snapshots/refed_executed_reuse",
+  "reservoir": "snapshots/reservoir",
+  "resource_sensitivity": "snapshots/resource_sensitivity"
+}

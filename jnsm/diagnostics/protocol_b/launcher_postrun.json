@@ -1,0 +1,5 @@
+{
+  "script": "run_source_stat_core.py",
+  "sha256": "74157c6f6b3f358e1eb2c59aef0663434ce2bf32631b7d848a07594289541f2c",
+  "change": "post-run resume protection only; executed code/ snapshots unchanged"
+}

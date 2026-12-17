@@ -1,0 +1,6 @@
+{
+  "name": "baseline_C3_B240",
+  "clients": 3,
+  "capacity": 240,
+  "regime": "same_batch_reference"
+}

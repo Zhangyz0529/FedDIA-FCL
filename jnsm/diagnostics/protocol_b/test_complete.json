@@ -1,0 +1,7 @@
+{
+  "all12_complete": true,
+  "validation_manifest_unchanged": true,
+  "validation_complete_sha256": "6ee081b1d8ff3f57953ee0c4b4816d19225c4d31bfb0018593c0ed1347117904",
+  "test_source_groups": 1,
+  "model_training_seeds_not_independent_source_repetitions": true
+}

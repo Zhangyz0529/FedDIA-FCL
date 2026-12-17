@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "comparisons": 40,
+  "new_training_complete": 30,
+  "reused": 10,
+  "test_complete": 40,
+  "verification": "PASS"
+}

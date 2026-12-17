@@ -1,0 +1,206 @@
+[
+  {
+    "seed": 42,
+    "matching": [
+      {
+        "method": "Small5",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      }
+    ],
+    "wide_task1_checkpoints_exact": true,
+    "frozen_backbone_unchanged": true,
+    "small9_first5_round_data_and_loss_exact": true
+  },
+  {
+    "seed": 43,
+    "matching": [
+      {
+        "method": "Small5",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      }
+    ],
+    "wide_task1_checkpoints_exact": true,
+    "frozen_backbone_unchanged": true,
+    "small9_first5_round_data_and_loss_exact": true
+  },
+  {
+    "seed": 123,
+    "matching": [
+      {
+        "method": "Small5",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small5",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "Small9",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FullReplay",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 1,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 2,
+        "same_data_replay_updates_as_small5": true
+      },
+      {
+        "method": "FedDIAStat",
+        "task": 3,
+        "same_data_replay_updates_as_small5": true
+      }
+    ],
+    "wide_task1_checkpoints_exact": true,
+    "frozen_backbone_unchanged": true,
+    "small9_first5_round_data_and_loss_exact": true
+  }
+]

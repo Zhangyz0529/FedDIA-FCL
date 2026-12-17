@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "runs": 120,
+  "all_test_population_ids_and_order_equal": true,
+  "population_hashes": {
+    "1/1/val": "3f6dea9ba01786b5bb77b2ccc2bb8e88e680d1e4c2547edd017a6b76a89d8758",
+    "1/1/test": "2b6b7004d8cc9edf9957324d3dc4984722f85fdf3b6b744f40657e43fe69d0dd",
+    "2/1/val": "3f6dea9ba01786b5bb77b2ccc2bb8e88e680d1e4c2547edd017a6b76a89d8758",
+    "2/1/test": "2b6b7004d8cc9edf9957324d3dc4984722f85fdf3b6b744f40657e43fe69d0dd",
+    "2/2/val": "793236c9a7238fb7a2f02bde400dfc19013df11d6f09d0a4f6052531f2ac4ad4",
+    "2/2/test": "0e885d6d5322d89392e80a8f742417f148b07b6dd5951a8eb08043c687abc4ad",
+    "3/1/val": "3f6dea9ba01786b5bb77b2ccc2bb8e88e680d1e4c2547edd017a6b76a89d8758",
+    "3/1/test": "2b6b7004d8cc9edf9957324d3dc4984722f85fdf3b6b744f40657e43fe69d0dd",
+    "3/2/val": "793236c9a7238fb7a2f02bde400dfc19013df11d6f09d0a4f6052531f2ac4ad4",
+    "3/2/test": "0e885d6d5322d89392e80a8f742417f148b07b6dd5951a8eb08043c687abc4ad",
+    "3/3/val": "0ee5b2e0f4ff79364edbbf50ede3b4372eae3d75f14cca6f89e40267cde61e16",
+    "3/3/test": "b30829ee8752ae2a069ea5d85dfac8483b773c3742871757fa0e05f7bf7bb32b"
+  },
+  "same_seed_same_physical_GPU": true,
+  "all_controls_pass": true,
+  "all_cache_bounds_obeyed": true,
+  "terminal_F1_thresholds_and_integer_counts_recomputed": true,
+  "all_saved_test_confusion_matrices_recomputed": true,
+  "formal_statistical_claims_added": false
+}

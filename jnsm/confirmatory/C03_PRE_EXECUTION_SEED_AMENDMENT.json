@@ -1,0 +1,6 @@
+{
+  "old_plan_sha256": "008c4e2b8be3a9e3063c9405dcb643f6453f88769443d223177549aed9821e4d",
+  "reason": "archived numpy seed formula seed*100000+offset must fit uint32; no C03 run started and no new outcome viewed",
+  "changes": "610001+ ->6101+;620001+ ->6201+;630001+ ->6301+",
+  "other_design_unchanged": true
+}

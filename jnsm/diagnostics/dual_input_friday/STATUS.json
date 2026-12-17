@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "training_complete": 6,
+  "source_evaluation_complete": 6,
+  "external_evaluation_complete": 6,
+  "independent_untouched_confirmation": false,
+  "scope": "working-day holdout with joint date and unseen-attack shift"
+}

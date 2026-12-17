@@ -1,0 +1,16 @@
+{
+  "id": "CIC_IDS_M0_5-5-5_s43",
+  "dataset": "CIC_IDS",
+  "arm": "M0",
+  "seed": 43,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "resource_sensitivity",
+  "condition": "clients_C10_B240",
+  "clients": 10,
+  "capacity": 240,
+  "regime": "fixed_per_client"
+}

@@ -1,0 +1,87 @@
+{
+  "protocol": "CTU_RBOT_BINARY_CAPTURE_HOLDOUT_CLASS_STRATIFIED_CHRONOLOGICAL_TASKS",
+  "source_roles": {
+    "train": 44,
+    "val": 45,
+    "test": 51
+  },
+  "label_map": {
+    "BENIGN": 0,
+    "Rbot": 1
+  },
+  "features": [
+    "Dur",
+    "TotPkts",
+    "TotBytes",
+    "SrcBytes"
+  ],
+  "stat_dim": 4,
+  "width": 48,
+  "full_update": true,
+  "task_definition": "Three class-stratified chronological thirds; BENIGN and Rbot recur throughout; current records never repeated",
+  "task_order_limitation": "Per-class time thirds can overlap; not new-class learning or a strict online timeline",
+  "source_scope": "Three captures in one CTU environment with host reuse; simulated clients within capture44",
+  "dataset_usage": "Unused for prior model development; eligibility and sampling never use model scores",
+  "schedules": {
+    "front": [
+      9,
+      5,
+      5
+    ],
+    "late": [
+      5,
+      7,
+      7
+    ]
+  },
+  "seeds": [
+    42,
+    43,
+    123
+  ],
+  "lr": 0.001737670720958496,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "local_epochs": 3,
+  "replay_capacity": 240,
+  "replay_weight": 0.5,
+  "optimizer_restart": "each client-round",
+  "replay_sampling": "shuffle memory each current batch, take min(64,len(memory)); same ordinary ER rule",
+  "replay_storage": "latest floor(240/seen_classes) per class after task; indices remain local",
+  "preprocessing": "sign*log1p(abs), population mean/SD fitted Task1 train only; frozen",
+  "score": "sum float64 non-BENIGN probabilities",
+  "threshold_rule": "max val TPR at empirical FPR<=.01; tie lower FPR, then higher threshold",
+  "calibration": "seen validation tasks pooled per checkpoint; never test-selected",
+  "test_policy": "all six validation runs complete before any test inference",
+  "metrics": "fixed-task macro-F1, class recall, argmax binary counts, calibrated counts, unique pooled terminal F1",
+  "selection_seed": 20261113,
+  "raw_quarantine_records": 190143,
+  "raw_cross_split_groups": 3680,
+  "raw_conflicting_label_groups": 9,
+  "float32_quarantine_ids": [],
+  "planned_full_runs": 6,
+  "independent_initializations": true,
+  "parameter_count": 18198,
+  "reference_state_bytes": 78907,
+  "cap_bytes": 9053766,
+  "byte_scope": "actual pickle protocol4 CPU full state uploads and downloads, Task1 included; no wire overhead/search cost",
+  "artifact_hashes": {
+    "data/source_hashes.json": "0d67ecaa0a089722c595e436f89df7c1da04e107bb8c7c69a0e674506e7d3483",
+    "data/preprocessing.npz": "ef0415d69af9e23abd23d5d9c22d080aee8c6ca8a3072c01309b584b9732ae42",
+    "data/val.npz": "36e24a4ddc694dcdd6eb042b49bdb29ff0489df249a4f42f1c9424927ec3ebe2",
+    "data/feature_schema.json": "ebfbdf3ca5d882f2f6469ade728757e2bd02544201f6a6194b857b4c78f5c040",
+    "data/class_task_client_support.csv": "2068cb560dcff24ea49982d98cc8cc05573e6ec273af347eb1bacca8df0a09b2",
+    "data/sample_manifest.csv": "6390c3d98939f768c3771f92fb051ae01fe5789e8819aceb60ea38c1084e6696",
+    "data/acceptance.json": "e4a11824fb969f1d5b8e217cabbe68bf10fbe0d29f1785b808558b1d1663a91c",
+    "data/candidate_support.csv": "18ce9f9e44a5bf27e4c56e00f60adbd2f47860a0d1aba0115800405c6501b46d",
+    "data/test.npz": "e7d78ba975dbe24c7100bc48d3ed20fd7e43187ba2cd7a411dfc2c7f8250f2be",
+    "data/configuration_identity.csv": "afc5ad51698aeea23d643654a71f6a25950abadac10cba1ce7e8da4ee804cce3",
+    "data/train.npz": "5171d83388eb169220a9bf0b0a02c52fdccc9e05eca3857b1e00e7aaa75e204b",
+    "data/filter_counts.csv": "cfa236867e8f2b276b3baa602fe2b2ca6e8f50dba85f0243ed3655aea2ed4df5"
+  },
+  "code_hashes": {
+    "code/independent_schedule.py": "1411ddc623857e6b842c342893dc2153a4a3e24d2292766b4c87317d6877ddf0",
+    "code/fcl_models_v4.py": "fa7f0ec07e00f9b92a11e38b16da70db79ff8538a45cc97024a727f1bd570cbe"
+  },
+  "frozen_utc": "2026-11-13T03:50:17.362273+00:00"
+}

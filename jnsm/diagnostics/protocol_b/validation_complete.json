@@ -1,0 +1,19 @@
+{
+  "all12_complete": true,
+  "results_sha256": {
+    "runs/Small5/seed_42/validation_result.json": "4888dff5cb5430f89925524315ee356c7596a8e958a4c50b2e85030162127be4",
+    "runs/Small5/seed_43/validation_result.json": "e1a1f6b9ae12571d0e9a28887d67d0a045894ac874ad8f0f603f4c39ce5a88c3",
+    "runs/Small5/seed_123/validation_result.json": "00ed764686f70dcab6b24594510a5fb3032d0bf149936823b8f0642294e2686c",
+    "runs/Small9/seed_42/validation_result.json": "30941462d5f8b9190f788c15060c056da80d400f211a3d8fd4b1a8a7112fafb2",
+    "runs/Small9/seed_43/validation_result.json": "352e61b01e9687f63d045a8fa2d7cec9c4353f78f4352a1b8a57b45bb1944d4f",
+    "runs/Small9/seed_123/validation_result.json": "7ec081e91b97c4e7e1315d04ab681491b814a41c42b3aac9a2384e6f9549b472",
+    "runs/FullReplay/seed_42/validation_result.json": "0e03c21582fc626379f37ceef3bb445cb609a263e67e794ec5e9a37e8c3753ce",
+    "runs/FullReplay/seed_43/validation_result.json": "4c16b302236c1acf9f2c440c95801a1f3aa573e5636512808d5e11e3b0dbc495",
+    "runs/FullReplay/seed_123/validation_result.json": "49d5de2a012df95917c3d105f24b9721191c11883261016cdba586e6865e0cc1",
+    "runs/FedDIAStat/seed_42/validation_result.json": "9105974583e6ae2704c0e176315b57c563d60db8106e8c83a23e694f70e73756",
+    "runs/FedDIAStat/seed_43/validation_result.json": "cefa1bb9795f2c3bc193726f96951dcf26ac6c8fb6fe3f0981b5e2801bf68b12",
+    "runs/FedDIAStat/seed_123/validation_result.json": "45244c27ef123b9419785d935b8b82e8d3ddd4f95607a27002aa64fe0f89679e"
+  },
+  "test_evaluated": false,
+  "methods_frozen_before_training": true
+}

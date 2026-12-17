@@ -1,0 +1,4 @@
+namespace,run,dataset,arm,role,seed,schedule,pooled_f1_percent,duplex_bytes
+classifier_head_budget,CIC_IDS_H_8-8-8_s42,CIC_IDS,H,budget_final,42,8/8/8,95.14145988493921,34561094
+classifier_head_budget,CIC_IDS_H_8-8-8_s43,CIC_IDS,H,budget_final,43,8/8/8,94.00833688942697,34561120
+classifier_head_budget,CIC_IDS_H_8-8-8_s123,CIC_IDS,H,budget_final,123,8/8/8,93.10411831958292,34561020

@@ -1,0 +1,25 @@
+{
+  "objective": "independent 9/5/5 vs5/7/7,3seeds; outputs isolated from historical batches",
+  "baseline": "${FED_DIA_PROJECT}/FedDIA_JISA_revised_20261112_core_v4.tex",
+  "baseline_sha256": "9c722ee0c6d64a358b8b1bdc6be16ad94f8f244e20e191b2b1cd4c36210ba7cf",
+  "seeds": [
+    42,
+    43,
+    123
+  ],
+  "schedules": [
+    [
+      9,
+      5,
+      5
+    ],
+    [
+      5,
+      7,
+      7
+    ]
+  ],
+  "conditional_experiments_enabled": false,
+  "protocol_choice": "awaiting optional preference; candidate profiling only, no training yet",
+  "resolved_protocol": "user accepted Rbot binary capture holdout; see PROTOCOL_ADOPTION.json"
+}

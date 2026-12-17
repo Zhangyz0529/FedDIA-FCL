@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE",
+  "training_complete": 120,
+  "test_complete": 120,
+  "total": 120,
+  "verification": "PASS",
+  "exploratory": true
+}

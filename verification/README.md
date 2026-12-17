@@ -1,0 +1,1 @@
+Run verify_package.py for public file hashes, Python syntax, JSON parsing and public snapshot bindings. Run jnsm/reproduce.py for actual CSV/statistical recomputation. examples/smoke_test.py is a synthetic CPU model test, not paper accuracy reproduction. Dataset semantic identity checks do not certify independent capture provenance.

@@ -1,0 +1,76 @@
+{
+  "created": "2026-12-16T00:02:42.537568+08:00",
+  "status": "FROZEN_BEFORE_NEW_SENSITIVITY_RESULTS",
+  "type": "exploratory resource sensitivity; not an amendment to original C03",
+  "seeds": [
+    42,
+    43,
+    123,
+    2026,
+    3407
+  ],
+  "seed_selection": "reuse complete conventional historical5-seed list, not select favorable8-seed subsets",
+  "methods": [
+    "M0",
+    "M1",
+    "M2",
+    "M3"
+  ],
+  "dataset": "CIC_IDS",
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "source_sha256": "4eff543c1f8f2da76198662042522f686149978fdf0397388b31b91eb8303b6b",
+  "client_counts": [
+    3,
+    5,
+    10
+  ],
+  "client_assignment": "child j descends from original client j modulo3; label-stratified deterministic round-robin assignment by sample-id hash; keep original record order within child",
+  "capture_scope": "same inherited traced source population; no new capture independence",
+  "evaluation": "same sample IDs and inputs per task/split across all conditions; sort sample IDs for inference",
+  "preprocessing": "reuse original frozen Task1-training-only scaler: fit population and arrays unchanged",
+  "memory_capacities": [
+    0,
+    30,
+    60,
+    120,
+    240,
+    480
+  ],
+  "fixed_per_client_capacity": 240,
+  "fixed_system_capacity": 720,
+  "fixed_system_per_client": {
+    "5": 144,
+    "10": 72
+  },
+  "zero_capacity": "M1 and M3 baseline; no duplicate training",
+  "baseline": "fresh3-client four-arm runs for all5seeds, matched physicalGPU; old mixed-device runs are not substituted",
+  "new_runs": 120,
+  "breakdown": {
+    "same_batch_baseline": 20,
+    "client5_10_per_client240": 40,
+    "buffer30_60_120_480_two_update_policies": 40,
+    "client5_10_system720_two_replay_policies": 20
+  },
+  "training": "archived AdamW,lr0.001737670720958496,batch64,localepochs3,all clients participate; fixed epochs not forced equal optimizer steps",
+  "sharing": "same-client-count same-seed Task1 M0 checkpoint shared by all later branches; own memory reconstructed with its cap",
+  "GPU_assignment": {
+    "42": 0,
+    "123": 0,
+    "2026": 0,
+    "43": 1,
+    "3407": 1
+  },
+  "test_gate": "no new sensitivity test inference until all120training results exist",
+  "selection": "fixed final checkpoints; no test-based tuning, seed removal, or optional stopping",
+  "not_scheduled": [
+    "client20",
+    "optional FedCLASS scale extension",
+    "new architecture",
+    "new confirmatory seeds",
+    "unqualified independent capture inference"
+  ]
+}

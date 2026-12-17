@@ -1,0 +1,33 @@
+{
+  "completed_utc": "2026-11-13T03:53:30.743092+00:00",
+  "six_runs_complete": true,
+  "results_sha256": {
+    "runs/front/seed_42/validation_complete.json": "3694c8b4ba2282a25e1babad790680bee288e70614933e76b8abdae6dbef20f9",
+    "runs/late/seed_42/validation_complete.json": "e3f0c564cf219e675f9515a2a441f6785a757bf9ff404b822cba777b777540e3",
+    "runs/front/seed_43/validation_complete.json": "65eb6b3bc25d17d9ca6156dd0989257e9c841a6c2b2028ec9c7dbd204d2e3a55",
+    "runs/late/seed_43/validation_complete.json": "d00003b5d40dd002dca9043ba05d6f2779c9af98c203c91ecc2e437279610171",
+    "runs/front/seed_123/validation_complete.json": "733dd9864593d205534facba9e004e8e1bb78b3712767ff3e0fa792983eca1df",
+    "runs/late/seed_123/validation_complete.json": "d5cc1e0ccc1df12d37f5b5bf723c04cd924154ae3cb7ea5a2a9be85fdd586b9a"
+  },
+  "paired_first5": [
+    {
+      "seed": 42,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    },
+    {
+      "seed": 43,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    },
+    {
+      "seed": 123,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    }
+  ],
+  "test_inference_started": false
+}

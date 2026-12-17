@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE_SIX_INDEPENDENT_RBOT_RUNS",
+  "training_runs": 6,
+  "seed_pairs": 3,
+  "model_checkpoints": 18,
+  "validation_and_test_checkpoint_pairs": 18,
+  "selected_records": 7800,
+  "new_attack_class_introduction_tested": false,
+  "baseline_core_v4_modified": false,
+  "conditional_experiments_started": false,
+  "all_outputs_isolated_in": "supplementary_data/independent_schedule_20261113_v1",
+  "result": "No consistent early macro-F1 gain; all six initial validation-calibrated test attack recalls are zero",
+  "manuscript_updated": true,
+  "pdf_compiled": false
+}

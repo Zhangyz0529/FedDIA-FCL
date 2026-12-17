@@ -1,0 +1,63 @@
+{
+  "status_scope": "BINARY_STAT_ONLY_CAPTURE_DAY_HELDOUT_SUPPLEMENT",
+  "methods": {
+    "Small5": {
+      "width": 48,
+      "rounds": [
+        5,
+        5,
+        5
+      ],
+      "freeze_after_task1": false
+    },
+    "Small9": {
+      "width": 48,
+      "rounds": [
+        9,
+        5,
+        5
+      ],
+      "freeze_after_task1": false
+    },
+    "FullReplay": {
+      "width": 128,
+      "rounds": [
+        5,
+        5,
+        5
+      ],
+      "freeze_after_task1": false
+    },
+    "FedDIAStat": {
+      "width": 128,
+      "rounds": [
+        5,
+        5,
+        5
+      ],
+      "freeze_after_task1": true
+    }
+  },
+  "seeds": [
+    42,
+    43,
+    123
+  ],
+  "lr": 0.001737670720958496,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "local_epochs": 3,
+  "replay_capacity": 240,
+  "replay_weight": 0.5,
+  "optimizer": "AdamW restarted each client-round",
+  "replay": "per binary class latest samples, total240/client; may replace old attack subtype when both binary labels recur",
+  "client_ownership": "three simulated clients; sources shared within train, no site independence claim",
+  "feature_dim": 77,
+  "cap_bytes": 24596190,
+  "reference_state_bytes": 273035,
+  "cap_rule": "Full128 full-state down/up,3 clients15 rounds;512 metadata bytes/client-round reserved",
+  "no_hyperparameter_search": true,
+  "test_policy": "Only after all12 validation runs; no test-driven selection or retraining",
+  "source_plan_sha256": "e10778602735a9f6112085cd2cc9aaac26ffd8ad58d3dd5530ff3b71a82629cb",
+  "data_manifest_sha256": "d81b3e05594c05047c329815878b18c0426de92dc6cda58367797c8611904296"
+}

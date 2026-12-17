@@ -1,0 +1,1 @@
+No new project-wide license was selected on behalf of the authors. The owner must confirm the intended license before describing this preparation bundle as licensed open-source. Preserve third-party notices. No unverified third-party vendor trees are included. This document does not grant rights over upstream code, datasets or model artifacts.

@@ -1,0 +1,18 @@
+{
+  "task1_constant_feature_indices": [
+    30,
+    31,
+    32,
+    44,
+    48,
+    49,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "diagnostic_only": true,
+  "no_retraining_or_test_based_changes": true
+}

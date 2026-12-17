@@ -1,0 +1,16 @@
+{
+  "label_vocabulary": {
+    "status": "PASS_VOCABULARY_ENCODING_EQUIVALENCE",
+    "datasets": 3,
+    "sample_labels_checked": 66963,
+    "frozen_v4_functions_checked": 4,
+    "test_only_classes_found": false,
+    "retraining_required": false,
+    "reinference_required": false,
+    "limitation": "Does not assert prospective preregistration or certify unrelated historical V2 runs"
+  },
+  "label_audit_hash": "a484252cbb7f56fe1cbb6c0fde35ea04091a393f0b28a3a957e9a3d99dcfe6c7",
+  "label_result": "Reused completed audit; no mapping or model-output change, no repeated training needed",
+  "baseline_tex_sha256": "9c722ee0c6d64a358b8b1bdc6be16ad94f8f244e20e191b2b1cd4c36210ba7cf",
+  "baseline_numbers_rechecked": true
+}

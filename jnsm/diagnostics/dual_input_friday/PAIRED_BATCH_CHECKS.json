@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 42,
+    "metric": "current_batches_sha256",
+    "equal": true
+  },
+  {
+    "seed": 42,
+    "metric": "replay_batches_sha256",
+    "equal": true
+  },
+  {
+    "seed": 43,
+    "metric": "current_batches_sha256",
+    "equal": true
+  },
+  {
+    "seed": 43,
+    "metric": "replay_batches_sha256",
+    "equal": true
+  },
+  {
+    "seed": 123,
+    "metric": "current_batches_sha256",
+    "equal": true
+  },
+  {
+    "seed": 123,
+    "metric": "replay_batches_sha256",
+    "equal": true
+  }
+]

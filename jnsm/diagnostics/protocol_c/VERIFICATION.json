@@ -1,0 +1,32 @@
+{
+  "status": "PASS_SIX_RUNS_AND_RECONSTRUCTION",
+  "training_runs": 6,
+  "seed_pairs": 3,
+  "checkpoint_evaluations": 18,
+  "fixed_task_cells": 36,
+  "validation_thresholds_independently_verified": true,
+  "all_test_counts_verified": true,
+  "all_caps_satisfied": true,
+  "first5_pair_checks": [
+    {
+      "seed": 42,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    },
+    {
+      "seed": 43,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    },
+    {
+      "seed": 123,
+      "initial_weights_identical": true,
+      "first5_weights_identical": true,
+      "first5_calls_identical": true
+    }
+  ],
+  "frozen_plan_sha256": "69acdc27a1d5f79658c2980f67b168a764a8b3644221298fa1c2792a6841244c",
+  "test_complete_sha256": "409b8d3310a866872b239cc863d6de1017f95e685bf9c05668cf7ea132b74d1c"
+}

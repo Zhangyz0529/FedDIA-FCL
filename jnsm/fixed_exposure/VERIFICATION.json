@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "comparisons": 40,
+  "new_training": 30,
+  "reused": 10,
+  "all_replay_presentations": 74700,
+  "shared_Task1_verified": true,
+  "current_batches_match_original": true,
+  "terminal_F1_recomputed": true,
+  "new_confirmatory_tests": false,
+  "M0_M2_replay_batch_hashes_equal": true,
+  "capacity30_reused_prior_buffer_exactly30": true
+}

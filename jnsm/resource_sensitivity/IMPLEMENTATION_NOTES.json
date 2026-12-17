@@ -1,0 +1,5 @@
+{
+  "memory_batch_rule": "min(actual_buffer_records,current_batch_size64), inherited unchanged",
+  "capacity30_60_exposure_caution": "lower replay batch size and presentation count; not a pure memory-diversity-only intervention",
+  "no_training_rule_change": true
+}

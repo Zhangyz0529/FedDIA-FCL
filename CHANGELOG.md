@@ -1,0 +1,1 @@
+2026-12-16: new source preparation bundle, adding confirmatory306/98 records, resource120, fixed-exposure40 (30 new+10 reuse), cache audit and plotting sources. Original Git history is untouched. Paths and unnecessary device UUIDs are sanitized; historical and public hashes are explicitly distinguished.

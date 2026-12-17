@@ -1,0 +1,121 @@
+seed,arm,key,old,new,equal
+42,M0,hidden_dim,48,48,True
+42,M0,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+42,M0,freeze_backbone,false,false,True
+42,M0,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+42,M0,replay_method,"""er""","""er""",True
+42,M0,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+42,M0,prior_mode,"""none""","""none""",True
+42,M0,fixed_updates,0,0,True
+42,M0,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+42,M0,start_task,0,0,True
+42,M1,hidden_dim,48,48,True
+42,M1,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+42,M1,freeze_backbone,false,false,True
+42,M1,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+42,M1,replay_method,"""er""","""er""",True
+42,M1,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+42,M1,prior_mode,"""none""","""none""",True
+42,M1,fixed_updates,0,0,True
+42,M1,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+42,M1,start_task,1,1,True
+42,M2,hidden_dim,48,48,True
+42,M2,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+42,M2,freeze_backbone,true,true,True
+42,M2,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+42,M2,replay_method,"""er""","""er""",True
+42,M2,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+42,M2,prior_mode,"""none""","""none""",True
+42,M2,fixed_updates,0,0,True
+42,M2,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+42,M2,start_task,1,1,True
+42,M3,hidden_dim,48,48,True
+42,M3,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+42,M3,freeze_backbone,true,true,True
+42,M3,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+42,M3,replay_method,"""er""","""er""",True
+42,M3,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+42,M3,prior_mode,"""none""","""none""",True
+42,M3,fixed_updates,0,0,True
+42,M3,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+42,M3,start_task,1,1,True
+43,M0,hidden_dim,48,48,True
+43,M0,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+43,M0,freeze_backbone,false,false,True
+43,M0,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+43,M0,replay_method,"""er""","""er""",True
+43,M0,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+43,M0,prior_mode,"""none""","""none""",True
+43,M0,fixed_updates,0,0,True
+43,M0,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+43,M0,start_task,0,0,True
+43,M1,hidden_dim,48,48,True
+43,M1,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+43,M1,freeze_backbone,false,false,True
+43,M1,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+43,M1,replay_method,"""er""","""er""",True
+43,M1,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+43,M1,prior_mode,"""none""","""none""",True
+43,M1,fixed_updates,0,0,True
+43,M1,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+43,M1,start_task,1,1,True
+43,M2,hidden_dim,48,48,True
+43,M2,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+43,M2,freeze_backbone,true,true,True
+43,M2,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+43,M2,replay_method,"""er""","""er""",True
+43,M2,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+43,M2,prior_mode,"""none""","""none""",True
+43,M2,fixed_updates,0,0,True
+43,M2,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+43,M2,start_task,1,1,True
+43,M3,hidden_dim,48,48,True
+43,M3,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+43,M3,freeze_backbone,true,true,True
+43,M3,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+43,M3,replay_method,"""er""","""er""",True
+43,M3,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+43,M3,prior_mode,"""none""","""none""",True
+43,M3,fixed_updates,0,0,True
+43,M3,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+43,M3,start_task,1,1,True
+123,M0,hidden_dim,48,48,True
+123,M0,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+123,M0,freeze_backbone,false,false,True
+123,M0,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+123,M0,replay_method,"""er""","""er""",True
+123,M0,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+123,M0,prior_mode,"""none""","""none""",True
+123,M0,fixed_updates,0,0,True
+123,M0,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+123,M0,start_task,0,0,True
+123,M1,hidden_dim,48,48,True
+123,M1,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+123,M1,freeze_backbone,false,false,True
+123,M1,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+123,M1,replay_method,"""er""","""er""",True
+123,M1,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+123,M1,prior_mode,"""none""","""none""",True
+123,M1,fixed_updates,0,0,True
+123,M1,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+123,M1,start_task,1,1,True
+123,M2,hidden_dim,48,48,True
+123,M2,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": true, ""dp"": false}",True
+123,M2,freeze_backbone,true,true,True
+123,M2,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+123,M2,replay_method,"""er""","""er""",True
+123,M2,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+123,M2,prior_mode,"""none""","""none""",True
+123,M2,fixed_updates,0,0,True
+123,M2,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+123,M2,start_task,1,1,True
+123,M3,hidden_dim,48,48,True
+123,M3,components,"{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}","{""adapter"": true, ""se"": true, ""cosface"": true, ""replay"": false, ""dp"": false}",True
+123,M3,freeze_backbone,true,true,True
+123,M3,frozen_trainable,"""adapter_classifier""","""adapter_classifier""",True
+123,M3,replay_method,"""er""","""er""",True
+123,M3,rounds_schedule,"[5, 5, 5]","[5, 5, 5]",True
+123,M3,prior_mode,"""none""","""none""",True
+123,M3,fixed_updates,0,0,True
+123,M3,label_map,"{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}","{""BENIGN"": 0, ""DDoS"": 1, ""DoS"": 2, ""FTP-Patator"": 3, ""PortScan"": 4, ""SSH-Patator"": 5}",True
+123,M3,start_task,1,1,True

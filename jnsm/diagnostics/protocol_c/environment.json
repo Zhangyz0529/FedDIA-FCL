@@ -1,0 +1,12 @@
+{
+  "recorded_after_execution": true,
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+  "torch": "2.1.2+cu121",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "sklearn": "1.2.2",
+  "platform": "Linux-5.10.0-60.18.0.50.oe2203.x86_64-x86_64-with-glibc2.34",
+  "actual_training_device": "cpu",
+  "training_threads": 2,
+  "scope": "execution environment, no hardware speed claim"
+}

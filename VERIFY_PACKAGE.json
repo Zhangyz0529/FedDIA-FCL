@@ -1,0 +1,23 @@
+{
+  "status": "PASS_TESTED_SCOPE",
+  "python_sources_parsed": 826,
+  "json_files_parsed": 458,
+  "actual_checks": [
+    "C03 statistics from98 pairs",
+    "93-run and1674-point census",
+    "1107 support records",
+    "120 resource and40 exposure records",
+    "4 portable summary figures",
+    "legacy11 figure replot with123 statistic groups",
+    "4 preprocessing module import checks",
+    "H/M4 training help",
+    "synthetic CPU forward/backprop/replay/aggregation"
+  ],
+  "training_repeated": false,
+  "raw_capture_rebuild_repeated": false,
+  "external_baseline_dependencies_installed": false,
+  "final_BE_manuscript_assets_bound": false,
+  "upstream_vendor_code_redistributed": false,
+  "license_chosen": false,
+  "scope_of_secret_scan": "common private-key/token patterns and specified absolute paths; not a complete security audit"
+}

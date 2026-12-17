@@ -1,0 +1,5 @@
+{
+  "clients": 3,
+  "capacity": 240,
+  "replay_batch": 30
+}

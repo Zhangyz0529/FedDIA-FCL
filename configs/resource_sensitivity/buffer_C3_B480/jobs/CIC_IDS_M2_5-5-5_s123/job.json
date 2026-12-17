@@ -1,0 +1,17 @@
+{
+  "id": "CIC_IDS_M2_5-5-5_s123",
+  "dataset": "CIC_IDS",
+  "arm": "M2",
+  "seed": 123,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "resource_sensitivity",
+  "condition": "buffer_C3_B480",
+  "clients": 3,
+  "capacity": 480,
+  "regime": "capacity",
+  "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+}

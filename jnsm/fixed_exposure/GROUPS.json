@@ -1,0 +1,542 @@
+[
+  {
+    "seed": 42,
+    "gpu": 0,
+    "jobs": [
+      {
+        "id": "CIC_IDS_M0_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s42",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 42,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s42"
+      }
+    ]
+  },
+  {
+    "seed": 43,
+    "gpu": 1,
+    "jobs": [
+      {
+        "id": "CIC_IDS_M0_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s43",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 43,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s43"
+      }
+    ]
+  },
+  {
+    "seed": 123,
+    "gpu": 0,
+    "jobs": [
+      {
+        "id": "CIC_IDS_M0_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s123",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 123,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s123"
+      }
+    ]
+  },
+  {
+    "seed": 2026,
+    "gpu": 0,
+    "jobs": [
+      {
+        "id": "CIC_IDS_M0_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s2026",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 2026,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+      }
+    ]
+  },
+  {
+    "seed": 3407,
+    "gpu": 1,
+    "jobs": [
+      {
+        "id": "CIC_IDS_M0_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B60",
+        "clients": 3,
+        "capacity": 60,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B120",
+        "clients": 3,
+        "capacity": 120,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "id": "CIC_IDS_M0_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M0",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      },
+      {
+        "id": "CIC_IDS_M2_5-5-5_s3407",
+        "dataset": "CIC_IDS",
+        "arm": "M2",
+        "seed": 3407,
+        "schedule": [
+          5,
+          5,
+          5
+        ],
+        "role": "fixed_replay_exposure",
+        "condition": "fixed30_C3_B240",
+        "clients": 3,
+        "capacity": 240,
+        "regime": "fixed_replay_batch30",
+        "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/baseline_C3_B240/runs/CIC_IDS_M0_5-5-5_s3407"
+      }
+    ]
+  }
+]

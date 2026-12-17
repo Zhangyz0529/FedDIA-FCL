@@ -1,0 +1,19 @@
+{
+  "user_choice": "接受Rbot二分类独立协议，完成六次训练",
+  "captures": {
+    "train": 44,
+    "val": 45,
+    "test": 51
+  },
+  "scope": "class-stratified repeated-class acquisition; not new attack class introduction",
+  "development_history": [
+    {
+      "stage": "eligibility preparation",
+      "failure": "After raw-vector deduplication, validation Rbot chronological third has270 eligible distinct records, below proposed300",
+      "change": "Use200 validation records/class/task uniformly",
+      "model_loaded": false,
+      "performance_used": false
+    }
+  ],
+  "training_started_at_adoption": false
+}

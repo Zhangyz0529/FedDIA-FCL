@@ -1,0 +1,45 @@
+{
+  "created": "2026-12-16T14:36:27.676993+08:00",
+  "status": "FROZEN_BEFORE_NEW_CONTROL_RESULTS",
+  "seeds": [
+    42,
+    43,
+    123,
+    2026,
+    3407
+  ],
+  "capacities": [
+    30,
+    60,
+    120,
+    240
+  ],
+  "arms": [
+    "M0",
+    "M2"
+  ],
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "clients": 3,
+  "replay_batch": 30,
+  "current_batch": 64,
+  "local_epochs": 3,
+  "replay_weight": 0.5,
+  "planned_comparisons": 40,
+  "new_training": 30,
+  "reused": 10,
+  "checkpoint_selection": "fixed task-end",
+  "threshold": "same validation-only rule as source",
+  "sharing": "source same-seed Task1 M0 state, no replay in Task1",
+  "GPU_assignment": {
+    "42": 0,
+    "43": 1,
+    "123": 0,
+    "2026": 0,
+    "3407": 1
+  },
+  "interpretation": "exploratory equal replay presentations; sample reuse/diversity still varies; no new confirmatory p-values"
+}

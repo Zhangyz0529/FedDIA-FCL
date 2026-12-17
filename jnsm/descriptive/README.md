@@ -1,0 +1,1 @@
+These two subsets were specified after full outcomes were visible. Seeds6115–6120 and6345–6350 respectively are combined with2026/3407. They are outcome-informed posthoc descriptions, not random/held-out samples, and never replace23/55 confirmatory pairs. No private discussions or submission history is distributed.

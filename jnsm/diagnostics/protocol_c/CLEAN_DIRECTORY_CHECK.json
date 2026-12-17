@@ -1,0 +1,6 @@
+{
+  "status": "PASS_CLEAN_DIRECTORY_RECOMPUTATION",
+  "checks": "all eighteen checkpoint scores, labels, thresholds and counts verified from packaged files",
+  "training_repeated": false,
+  "all_raw_training_output_tables_preserved": true
+}

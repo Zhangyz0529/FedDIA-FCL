@@ -1,0 +1,524 @@
+[
+  {
+    "arm": "front",
+    "seed": 42,
+    "checkpoint": 1,
+    "macro_f1_percent": 31.391380307951483,
+    "class_recalls_percent": [
+      89.8,
+      0.4
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 51,
+      "TN": 449,
+      "FN": 498,
+      "TPR_percent": 0.4,
+      "FPR_percent": 10.2
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 498,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.4
+    },
+    "threshold": 0.9999996423721313,
+    "cumulative_duplex_bytes": 4261284,
+    "normal_test": 500
+  },
+  {
+    "arm": "front",
+    "seed": 42,
+    "checkpoint": 2,
+    "macro_f1_percent": 32.01903467029232,
+    "class_recalls_percent": [
+      94.19999999999999,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 58,
+      "TN": 942,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 5.8
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 998,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.2
+    },
+    "threshold": 1.0,
+    "cumulative_duplex_bytes": 6628670,
+    "normal_test": 1000
+  },
+  {
+    "arm": "front",
+    "seed": 42,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.199732798931194,
+    "class_recalls_percent": [
+      99.4,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 9,
+      "TN": 1491,
+      "FN": 1500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.6
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 6,
+      "TN": 1494,
+      "FN": 1500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.4
+    },
+    "threshold": 0.9994871616363525,
+    "cumulative_duplex_bytes": 8996058,
+    "normal_test": 1500
+  },
+  {
+    "arm": "late",
+    "seed": 42,
+    "checkpoint": 1,
+    "macro_f1_percent": 31.343030194087014,
+    "class_recalls_percent": [
+      89.60000000000001,
+      0.4
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 52,
+      "TN": 448,
+      "FN": 498,
+      "TPR_percent": 0.4,
+      "FPR_percent": 10.4
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 498,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.4
+    },
+    "threshold": 0.9999945163726807,
+    "cumulative_duplex_bytes": 2367382,
+    "normal_test": 500
+  },
+  {
+    "arm": "late",
+    "seed": 42,
+    "checkpoint": 2,
+    "macro_f1_percent": 31.99591975518531,
+    "class_recalls_percent": [
+      94.1,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 59,
+      "TN": 941,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 5.9
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 998,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.2
+    },
+    "threshold": 1.0,
+    "cumulative_duplex_bytes": 5681714,
+    "normal_test": 1000
+  },
+  {
+    "arm": "late",
+    "seed": 42,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.566987504350834,
+    "class_recalls_percent": [
+      99.4,
+      0.33333333333333337
+    ],
+    "argmax": {
+      "TP": 5,
+      "FP": 9,
+      "TN": 1491,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 1498,
+      "FN": 1500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.13333333333333333
+    },
+    "threshold": 0.99998939037323,
+    "cumulative_duplex_bytes": 8996044,
+    "normal_test": 1500
+  },
+  {
+    "arm": "front",
+    "seed": 43,
+    "checkpoint": 1,
+    "macro_f1_percent": 31.871412663322168,
+    "class_recalls_percent": [
+      91.8,
+      0.4
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 41,
+      "TN": 459,
+      "FN": 498,
+      "TPR_percent": 0.4,
+      "FPR_percent": 8.2
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 8,
+      "TN": 492,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 1.6
+    },
+    "threshold": 0.9994097948074341,
+    "cumulative_duplex_bytes": 4261282,
+    "normal_test": 500
+  },
+  {
+    "arm": "front",
+    "seed": 43,
+    "checkpoint": 2,
+    "macro_f1_percent": 31.54744724027382,
+    "class_recalls_percent": [
+      91.3,
+      0.2
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 87,
+      "TN": 913,
+      "FN": 998,
+      "TPR_percent": 0.2,
+      "FPR_percent": 8.7
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 1000,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.0
+    },
+    "threshold": 2.0,
+    "cumulative_duplex_bytes": 6628664,
+    "normal_test": 1000
+  },
+  {
+    "arm": "front",
+    "seed": 43,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.566987504350834,
+    "class_recalls_percent": [
+      99.4,
+      0.33333333333333337
+    ],
+    "argmax": {
+      "TP": 5,
+      "FP": 9,
+      "TN": 1491,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6
+    },
+    "alarm": {
+      "TP": 5,
+      "FP": 14,
+      "TN": 1486,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.9333333333333333
+    },
+    "threshold": 0.0032185777090489864,
+    "cumulative_duplex_bytes": 8996040,
+    "normal_test": 1500
+  },
+  {
+    "arm": "late",
+    "seed": 43,
+    "checkpoint": 1,
+    "macro_f1_percent": 32.875739150421026,
+    "class_recalls_percent": [
+      97.0,
+      0.2
+    ],
+    "argmax": {
+      "TP": 1,
+      "FP": 15,
+      "TN": 485,
+      "FN": 499,
+      "TPR_percent": 0.2,
+      "FPR_percent": 3.0
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 498,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.4
+    },
+    "threshold": 0.9998903274536133,
+    "cumulative_duplex_bytes": 2367380,
+    "normal_test": 500
+  },
+  {
+    "arm": "late",
+    "seed": 43,
+    "checkpoint": 2,
+    "macro_f1_percent": 31.83367416496251,
+    "class_recalls_percent": [
+      93.4,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 66,
+      "TN": 934,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 6.6
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 1000,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.0
+    },
+    "threshold": 2.0,
+    "cumulative_duplex_bytes": 5681708,
+    "normal_test": 1000
+  },
+  {
+    "arm": "late",
+    "seed": 43,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.566987504350834,
+    "class_recalls_percent": [
+      99.4,
+      0.33333333333333337
+    ],
+    "argmax": {
+      "TP": 5,
+      "FP": 9,
+      "TN": 1491,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 3,
+      "TN": 1497,
+      "FN": 1500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.2
+    },
+    "threshold": 0.9999047517776489,
+    "cumulative_duplex_bytes": 8996036,
+    "normal_test": 1500
+  },
+  {
+    "arm": "front",
+    "seed": 123,
+    "checkpoint": 1,
+    "macro_f1_percent": 31.680152392264127,
+    "class_recalls_percent": [
+      91.0,
+      0.4
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 45,
+      "TN": 455,
+      "FN": 498,
+      "TPR_percent": 0.4,
+      "FPR_percent": 9.0
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 498,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.4
+    },
+    "threshold": 0.9999996423721313,
+    "cumulative_duplex_bytes": 4261278,
+    "normal_test": 500
+  },
+  {
+    "arm": "front",
+    "seed": 123,
+    "checkpoint": 2,
+    "macro_f1_percent": 32.40959783710713,
+    "class_recalls_percent": [
+      95.89999999999999,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 41,
+      "TN": 959,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 4.1
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 998,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.2
+    },
+    "threshold": 1.0,
+    "cumulative_duplex_bytes": 6628660,
+    "normal_test": 1000
+  },
+  {
+    "arm": "front",
+    "seed": 123,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.55188361645529,
+    "class_recalls_percent": [
+      99.33333333333333,
+      0.33333333333333337
+    ],
+    "argmax": {
+      "TP": 5,
+      "FP": 10,
+      "TN": 1490,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6666666666666666
+    },
+    "alarm": {
+      "TP": 5,
+      "FP": 11,
+      "TN": 1489,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.7333333333333333
+    },
+    "threshold": 0.10655442625284195,
+    "cumulative_duplex_bytes": 8996036,
+    "normal_test": 1500
+  },
+  {
+    "arm": "late",
+    "seed": 123,
+    "checkpoint": 1,
+    "macro_f1_percent": 31.584147105381753,
+    "class_recalls_percent": [
+      90.60000000000001,
+      0.4
+    ],
+    "argmax": {
+      "TP": 2,
+      "FP": 47,
+      "TN": 453,
+      "FN": 498,
+      "TPR_percent": 0.4,
+      "FPR_percent": 9.4
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 7,
+      "TN": 493,
+      "FN": 500,
+      "TPR_percent": 0.0,
+      "FPR_percent": 1.4
+    },
+    "threshold": 0.9995388984680176,
+    "cumulative_duplex_bytes": 2367386,
+    "normal_test": 500
+  },
+  {
+    "arm": "late",
+    "seed": 123,
+    "checkpoint": 2,
+    "macro_f1_percent": 31.949642735624362,
+    "class_recalls_percent": [
+      93.89999999999999,
+      0.0
+    ],
+    "argmax": {
+      "TP": 0,
+      "FP": 61,
+      "TN": 939,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 6.1
+    },
+    "alarm": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 1000,
+      "FN": 1000,
+      "TPR_percent": 0.0,
+      "FPR_percent": 0.0
+    },
+    "threshold": 2.0,
+    "cumulative_duplex_bytes": 5681712,
+    "normal_test": 1000
+  },
+  {
+    "arm": "late",
+    "seed": 123,
+    "checkpoint": 3,
+    "macro_f1_percent": 33.566987504350834,
+    "class_recalls_percent": [
+      99.4,
+      0.33333333333333337
+    ],
+    "argmax": {
+      "TP": 5,
+      "FP": 9,
+      "TN": 1491,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6
+    },
+    "alarm": {
+      "TP": 5,
+      "FP": 10,
+      "TN": 1490,
+      "FN": 1495,
+      "TPR_percent": 0.3333333333333333,
+      "FPR_percent": 0.6666666666666666
+    },
+    "threshold": 0.07170138508081436,
+    "cumulative_duplex_bytes": 8996042,
+    "normal_test": 1500
+  }
+]

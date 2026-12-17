@@ -1,0 +1,96 @@
+{
+  "runs": [
+    {
+      "method": "FedDIAStat",
+      "seed": 123,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "FedDIAStat",
+      "seed": 42,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "FedDIAStat",
+      "seed": 43,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "FullReplay",
+      "seed": 123,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "FullReplay",
+      "seed": 42,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "FullReplay",
+      "seed": 43,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small5",
+      "seed": 123,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small5",
+      "seed": 42,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small5",
+      "seed": 43,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small9",
+      "seed": 123,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small9",
+      "seed": 42,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    },
+    {
+      "method": "Small9",
+      "seed": 43,
+      "all_stages_predictions_counts_verified": true,
+      "cap_verified": true,
+      "test_follows_validation_complete": true
+    }
+  ],
+  "all12_passed": true,
+  "source_groups_disjoint": true,
+  "normalized_model_input_duplicates_across_splits": 0,
+  "preprocessing_fit_task1_train_only": true,
+  "frozen_data_code_and_plan_hashes_unchanged": true,
+  "all21_raw_row_recomputations_passed": true,
+  "training_seeds_not_independent_source_validation": true,
+  "protocol_scope": "binary stat-only capture-day heldout; not original multimodal source certification"
+}

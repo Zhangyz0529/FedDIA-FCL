@@ -1,0 +1,5 @@
+{
+  "cross_split_duplicate_groups": 0,
+  "samples": 13200,
+  "definition": "actual signed-log and standardized float32 model input bytes"
+}

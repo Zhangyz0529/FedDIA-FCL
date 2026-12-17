@@ -1,0 +1,110 @@
+[
+  {
+    "run": "runs/FedDIAStat/seed_123",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 57,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/FedDIAStat/seed_42",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 14,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/FedDIAStat/seed_43",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 123,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/FullReplay/seed_123",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 57,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/FullReplay/seed_42",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 14,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/FullReplay/seed_43",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 123,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small5/seed_123",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 123,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small5/seed_42",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 56,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small5/seed_43",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 3,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small9/seed_123",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 1,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small9/seed_42",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 3,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  },
+  {
+    "run": "runs/Small9/seed_43",
+    "probabilities_valid": true,
+    "unique_alarm_scores": 32,
+    "normal_score_1_count": 0,
+    "attack_score_1_count": 0,
+    "normal_support": 1500,
+    "attack_support": 1500
+  }
+]

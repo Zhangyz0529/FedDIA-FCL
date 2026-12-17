@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "formal_runs": 6,
+  "source_evaluations": 6,
+  "external_evaluations": 6,
+  "external_count_rows_verified": 144,
+  "validation_count_rows_verified": 144,
+  "all_validation_operating_points_obey_cap": true,
+  "all_threshold_searches_reconstructed": true,
+  "paired_checks": 18,
+  "same_seed_same_gpu": true,
+  "test_day_used_in_training": false,
+  "independent_untouched_confirmation": false
+}

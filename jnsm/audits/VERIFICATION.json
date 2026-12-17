@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "overlap_pairs": 12,
+  "nonzero_terminal_differences": 5,
+  "data_bytes_equal": true,
+  "recorded_configuration_equal": true,
+  "all_prediction_populations_aligned": true,
+  "cache_client_stage_rows": 1350,
+  "cache_counts_reconstructed_from_retention_rule": true,
+  "M0_M2_cache_counts_identical": true,
+  "old_per_run_software_versions": "NOT_ESTABLISHED_FROM_REVIEWED_ARTIFACTS",
+  "initial_pretraining_state_hashes": "NOT_SAVED",
+  "no_training_or_inference": true
+}

@@ -1,0 +1,9 @@
+{
+  "training_runs": 12,
+  "test_models": 12,
+  "independent_test_source_groups": 1,
+  "all_verification_passed": true,
+  "early_acceptance_passed": false,
+  "scope": "PASS_FLOW_RECORD_CAPTURE_DAY_BINARY_STAT_ONLY",
+  "original_experiments_untouched": true
+}

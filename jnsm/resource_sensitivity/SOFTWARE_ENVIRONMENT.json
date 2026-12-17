@@ -1,0 +1,11 @@
+{
+  "python": "3.9.25 (main, Nov  3 2025, 22:33:05) \n[GCC 11.2.0]",
+  "platform": "Linux-5.10.0-60.18.0.50.oe2203.x86_64-x86_64-with-glibc2.34",
+  "torch": "2.1.2+cu121",
+  "CUDA_build": "12.1",
+  "cuDNN": 8906,
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "sklearn": "1.2.2",
+  "note": "GPU UUID/name/driver are observed per execution, not inferred from this sandbox process"
+}

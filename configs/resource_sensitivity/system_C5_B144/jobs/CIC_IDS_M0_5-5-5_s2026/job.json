@@ -1,0 +1,17 @@
+{
+  "id": "CIC_IDS_M0_5-5-5_s2026",
+  "dataset": "CIC_IDS",
+  "arm": "M0",
+  "seed": 2026,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "resource_sensitivity",
+  "condition": "system_C5_B144",
+  "clients": 5,
+  "capacity": 144,
+  "regime": "fixed_system720",
+  "prefix": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/clients_C5_B240/runs/CIC_IDS_M0_5-5-5_s2026"
+}

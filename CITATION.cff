@@ -1,0 +1,5 @@
+cff-version: 1.2.0
+message: "Please cite the associated FedDIA manuscript; this preparation package is not a published journal article."
+title: "FedDIA: Adaptation and replay in federated continual intrusion detection under communication and memory constraints"
+type: software
+repository-code: "https://github.com/Zhangyz0529/FedDIA"

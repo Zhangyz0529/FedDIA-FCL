@@ -1,0 +1,6 @@
+{
+  "name": "buffer_C3_B30",
+  "clients": 3,
+  "capacity": 30,
+  "regime": "capacity"
+}

@@ -1,0 +1,26 @@
+index,field,unit,formula,direction_rule
+0,duration_s,s,last observed timestamp minus first; zero if fewer than2 packets,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+1,fwd_frame_packets,packets,number of forward captured frames,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+2,bwd_frame_packets,packets,number of backward captured frames,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+3,fwd_captured_frame_bytes,bytes,sum of forward len(anonymized captured frame),forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+4,bwd_captured_frame_bytes,bytes,sum of backward len(anonymized captured frame),forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+5,fwd_len_mean,bytes,"forward captured-frame length mean, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+6,fwd_len_std_ddof0,bytes,"forward captured-frame length population SD (numpy ddof0), zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+7,fwd_len_max,bytes,"forward captured-frame length maximum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+8,fwd_len_min,bytes,"forward captured-frame length minimum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+9,bwd_len_mean,bytes,"backward captured-frame length mean, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+10,bwd_len_std_ddof0,bytes,"backward captured-frame length population SD (numpy ddof0), zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+11,bwd_len_max,bytes,"backward captured-frame length maximum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+12,bwd_len_min,bytes,"backward captured-frame length minimum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+13,all_len_mean,bytes,"all captured-frame length mean, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+14,all_len_std_ddof0,bytes,"all captured-frame length population SD (numpy ddof0), zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+15,all_len_max,bytes,"all captured-frame length maximum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+16,all_len_min,bytes,"all captured-frame length minimum, zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+17,iat_mean_s,s,mean of consecutive all-direction timestamp differences; zero for fewer than2,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+18,iat_std_ddof0_s,s,"population SD of consecutive all-direction timestamp differences, ddof0; zero for empty",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+19,iat_max_s,s,maximum consecutive all-direction timestamp difference; zero for empty,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+20,iat_min_s,s,minimum consecutive all-direction timestamp difference; zero for empty,forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+21,packets_per_s,packets/s,"total frame count / duration, zero if duration<=0",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+22,captured_frame_bytes_per_s,bytes/s,"sum captured frame lengths / duration, zero if duration<=0",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+23,fwd_packets_per_s,packets/s,"forward frame count / duration, zero if duration<=0",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction
+24,bwd_packets_per_s,packets/s,"backward frame count / duration, zero if duration<=0",forward iff original src_ip:src_port string lexicographically greater than dst_ip:dst_port string; not first packet direction

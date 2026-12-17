@@ -1,0 +1,6 @@
+{
+  "reason": "Match archived fcl_protocol CLIENTS A/B/C; numeric-to-letter keys only before first training",
+  "before_sha256": "b30b6726258d43ca28b3f3198370ae3ae0e800aa5b1f78c627c5e4aa2e9b2430",
+  "after_sha256": "ddf334501451956b5a62267f7edcddfd9a8448a4ce84004f4584026ce3169755",
+  "sample_order_arrays_labels_unchanged": true
+}

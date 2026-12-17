@@ -1,0 +1,72 @@
+[
+  {
+    "seed": 42,
+    "arm": "M0",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M0_5-5-5_s42",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 42,
+    "arm": "M2",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M2_5-5-5_s42",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 43,
+    "arm": "M0",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M0_5-5-5_s43",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 43,
+    "arm": "M2",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M2_5-5-5_s43",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 123,
+    "arm": "M0",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M0_5-5-5_s123",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 123,
+    "arm": "M2",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M2_5-5-5_s123",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 2026,
+    "arm": "M0",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M0_5-5-5_s2026",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 2026,
+    "arm": "M2",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M2_5-5-5_s2026",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 3407,
+    "arm": "M0",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M0_5-5-5_s3407",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  },
+  {
+    "seed": 3407,
+    "arm": "M2",
+    "source": "${FED_DIA_PROJECT}/supplementary_data/resource_sensitivity_20261216_v1/conditions/buffer_C3_B30/runs/CIC_IDS_M2_5-5-5_s3407",
+    "reason": "same first30 shuffled records and same sampler/update rules; all prior buffers>=30",
+    "presentations": 74700
+  }
+]

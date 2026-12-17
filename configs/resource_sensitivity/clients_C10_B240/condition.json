@@ -1,0 +1,6 @@
+{
+  "name": "clients_C10_B240",
+  "clients": 10,
+  "capacity": 240,
+  "regime": "fixed_per_client"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "CIC_IDS_M0_5-5-5_s123",
+  "dataset": "CIC_IDS",
+  "arm": "M0",
+  "seed": 123,
+  "schedule": [
+    5,
+    5,
+    5
+  ],
+  "role": "resource_sensitivity",
+  "condition": "baseline_C3_B240",
+  "clients": 3,
+  "capacity": 240,
+  "regime": "same_batch_reference"
+}

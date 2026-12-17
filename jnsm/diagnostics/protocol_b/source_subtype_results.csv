@@ -1,0 +1,241 @@
+method,seed,stage,target_val_fpr,original_label,support,binary_alarm_recall,source_group,interpretation
+Small5,42,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.01,BENIGN,1500,0.02,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.01,Web Attack  Brute Force,1014,0.05029585798816568,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.01,Web Attack  Sql Injection,13,0.6153846153846154,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.01,Web Attack  XSS,445,0.011235955056179775,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,42,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.01,BENIGN,1500,0.014666666666666666,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.01,Web Attack  Sql Injection,13,0.46153846153846156,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.01,Web Attack  XSS,445,0.0044943820224719105,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,43,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.01,BENIGN,1500,0.017333333333333333,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.01,Web Attack  Brute Force,1014,0.05128205128205128,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.01,Web Attack  Sql Injection,13,0.5384615384615384,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.01,Web Attack  XSS,445,0.029213483146067417,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small5,123,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.01,BENIGN,1500,0.016,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.01,Web Attack  Brute Force,1014,0.011834319526627219,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.01,Web Attack  Sql Injection,13,0.5384615384615384,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.01,Web Attack  XSS,445,0.0044943820224719105,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,42,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.01,BENIGN,1500,0.009333333333333334,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.01,Web Attack  Brute Force,1014,0.01775147928994083,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.01,Web Attack  Sql Injection,13,0.38461538461538464,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.01,Web Attack  XSS,445,0.0044943820224719105,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,43,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.01,BENIGN,1500,0.016,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.01,Web Attack  Brute Force,1014,0.02564102564102564,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.01,Web Attack  Sql Injection,13,0.3076923076923077,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.01,Web Attack  XSS,445,0.0044943820224719105,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+Small9,123,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.01,BENIGN,1500,0.014666666666666666,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.01,Web Attack  Brute Force,1014,0.05226824457593689,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.01,Web Attack  Sql Injection,13,0.6153846153846154,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.01,Web Attack  XSS,445,0.02247191011235955,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,42,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.01,BENIGN,1500,0.012666666666666666,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.01,Web Attack  Brute Force,1014,0.01282051282051282,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.01,Web Attack  Sql Injection,13,0.6153846153846154,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.01,Web Attack  XSS,445,0.011235955056179775,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,43,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.01,BENIGN,1500,0.02,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.01,Web Attack  Brute Force,1014,0.011834319526627219,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.01,Web Attack  Sql Injection,13,0.46153846153846156,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.01,Web Attack  XSS,445,0.006741573033707865,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FullReplay,123,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.01,BENIGN,1500,0.012666666666666666,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.01,Infiltration,28,0.07142857142857142,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.01,Web Attack  Brute Force,1014,0.07593688362919132,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.01,Web Attack  XSS,445,0.02247191011235955,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,42,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,43,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.01,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,1,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.01,BENIGN,1500,0.006,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.01,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.01,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.01,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.01,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.001,BENIGN,1500,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.001,Infiltration,28,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.001,Web Attack  Brute Force,1014,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.001,Web Attack  Sql Injection,13,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head
+FedDIAStat,123,3,0.001,Web Attack  XSS,445,0.0,capture_day:Thursday,Alarm recall on original subtype; no subtype prediction head

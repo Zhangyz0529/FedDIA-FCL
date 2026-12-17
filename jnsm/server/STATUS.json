@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETE",
+  "independent_processes": 10,
+  "same_GPU": "RTX6000",
+  "whole_system_energy_measured": false,
+  "feature_preparation_timing_measured": false
+}
